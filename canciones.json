@@ -2351,7 +2351,11 @@
       "<b>Sería como un pájaro herido<br>que se muere en el suelo.<br>Sería como un ciervo que brama,<br>por agua en el desierto.<br><br>/Si no fuera por tu gracia<br>y por tu amor/</b>"
     ],
     "tono": "MI",
-    "carpeta": "Q"
+    "carpeta": "",
+    "acordes": [
+      "[MI]Que sería de [SI]mí\nsi no me hubieras [LA]alcanzado,\n[MI]donde estaría [SI]hoy\nsi no hubieras [LA]perdonado,\nha[MI]bría un vacío en mi [SI]corazón\nvaga[DO#m]ría sin rumbo, sin [LA]dirección.\n\n/Si no [MI]fuera por tu [SI]gracia\ny por tu [LA]amor/",
+      "Se[FA#m]ría como un pájaro [DO#m]herido\nque se muere en el [SI]suelo.\n[FA#m]Sería como un ciervo que [DO#m]brama,\npor agua en el desie[SI]rto.\n\n/Si no [LA]fuera por tu [SI]gracia\ny por tu [DO#m]amor/[MI]"
+    ]
   },
   {
     "titulo": "Quebrantado fuiste oh Jesús (Gloria en lo alto)",
