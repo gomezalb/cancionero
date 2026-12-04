@@ -212,10 +212,11 @@
   },
   {
     "titulo": "Al que es digno",
-    "preview": "/Al que es Digno, \u000bde recibir la gloria.\u000bAl que es Digno, \u000bde recibir el honor/",
+    "preview": "/Al que es Digno, \nde recibir la gloria.\nAl que es Digno, \nde recibir el honor/",
     "slides": [
-      "<b>/Al que es Digno, <br>de recibir la gloria.<br>Al que es Digno, <br>de recibir el honor/</b>",
-      "<b>Levantemos nuestras manos <br>y adoremos,<br>A Jesús, Cordero de gloria.<br>Y exaltemos su incomparable majestad<br><br>Al que vive por siempre, <br>al gran Yo Soy,<br>a Jesús.</b>"
+      "<b>/Al que es Digno,</b><br><b>de recibir la gloria.</b><br><b>Al que es Digno,</b><br><b>de recibir el honor/</b>",
+      "<b>Levantemos nuestras manos</b><br><b>y adoremos,</b><br><b>A Jesús, Cordero de gloria.</b><br><b>Y exaltemos su incomparable majestad</b>",
+      "<b>Al que vive por siempre,</b><br><b>al gran Yo Soy,</b><br><b>a Jesús.</b>"
     ],
     "tono": "LA",
     "carpeta": "",
@@ -2349,10 +2350,12 @@
   },
   {
     "titulo": "Que sería de mí",
-    "preview": "Que sería de mí\u000bsi no me hubieras alcanzado,\u000bdonde estaría hoy\u000bsi no hubieras perdonado,\u000bhabría un vacío en mi corazón\u000bvagaría sin rumbo, sin dirección.\u000b\u000b/Si no fuera por tu gracia\u000by por tu amor/",
+    "preview": "Que sería de mí\nsi no me hubieras alcanzado,\ndonde estaría hoy\nsi no hubieras perdonado,\nhabría un vacío en mi corazón\nvagaría sin rumbo, sin dirección.",
     "slides": [
-      "<b>Que sería de mí<br>si no me hubieras alcanzado,<br>donde estaría hoy<br>si no hubieras perdonado,<br>habría un vacío en mi corazón<br>vagaría sin rumbo, sin dirección.<br><br>/Si no fuera por tu gracia<br>y por tu amor/</b>",
-      "<b>Sería como un pájaro herido<br>que se muere en el suelo.<br>Sería como un ciervo que brama,<br>por agua en el desierto.<br><br>/Si no fuera por tu gracia<br>y por tu amor/</b>"
+      "<b>Que sería de mí</b><br><b>si no me hubieras alcanzado,</b><br><b>donde estaría hoy</b><br><b>si no hubieras perdonado,</b><br><b>habría un vacío en mi corazón</b><br><b>vagaría sin rumbo, sin dirección.</b>",
+      "<b>/Si no fuera por tu gracia</b><br><b>y por tu amor/</b>",
+      "<b>Sería como un pájaro herido</b><br><b>que se muere en el suelo.</b><br><b>Sería como un ciervo que brama,</b><br><b>por agua en el desierto.</b>",
+      "<b>/Si no fuera por tu gracia</b><br><b>y por tu amor/</b>"
     ],
     "tono": "MI",
     "carpeta": "",
@@ -2469,9 +2472,9 @@
     "carpeta": "Alabanza",
     "tono": "SOL",
     "acordes": [
-      "[SOL]Quiero levantar mis [SIm]manos\n[MI]quiero levantar mi [LAm]voz\n[MI]ofreciendo a ti mi [LAm]vida\n[RE]en santidad y [Sol]amor",
-      "[MIm]Padre solo a ti te ofrezco\nmi [SIm]vida y mi corazón\n[LAm]y me postro en tu pre[RE]sencia\n[LAm]en adora[RE]ción",
-      "[SOL]/Hijo de [SIm]Dios,[REm] [SOL]recibe [DO]hoy[DOm]\ntoda la [SOL]glor[MIm]ia, la [LAm]honra [RE]y hon[SOL]or/"
+      "Quiero levantar mis manos\nquiero levantar mi voz\nofreciendo a ti mi vida\nen santidad y amor",
+      "Padre solo a ti te ofrezco\nmi vida y mi corazón\ny me postro en tu presencia\nen adoración",
+      "/Hijo de Dios, recibe hoy\ntoda la gloria, la honra y el honor/"
     ]
   },
   {
@@ -2860,9 +2863,10 @@
   },
   {
     "titulo": "Somos un cuerpo en Cristo",
-    "preview": "/Somos un cuerpo en Cristo, ¡Aleluya!/\u000b\nCuando estamos juntos,\u000bentre nosotros Jesús está.\u000bCuando estamos juntos,\u000bhay poder y autoridad,\u000ben su nombre.",
+    "preview": "/Somos un cuerpo en Cristo, ¡Aleluya!/",
     "slides": [
-      "<b>/Somos un cuerpo en Cristo, ¡Aleluya!/<br><br>Cuando estamos juntos,<br>entre nosotros Jesús está.<br>Cuando estamos juntos,<br>hay poder y autoridad,<br>en su nombre.</b>"
+      "<b>/Somos un cuerpo en Cristo, ¡Aleluya!/</b>",
+      "<b>Cuando estamos juntos,</b><br><b>entre nosotros Jesús está.</b><br><b>Cuando estamos juntos,</b><br><b>hay poder y autoridad,</b><br><b>en su nombre.</b>"
     ],
     "tono": "SOL",
     "carpeta": "S",
