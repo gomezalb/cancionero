@@ -633,7 +633,11 @@
       "<b>/Llenas hoy mi corazón <br>con tu presencia<br>Llenas de alegría y paz <br>todo mi ser<br>De cualquier necesidad <br>tú me responderás<br>Porque me amas, me amas/</b>"
     ],
     "tono": "MI",
-    "carpeta": "C"
+    "carpeta": "",
+    "acordes": [
+      "Con mis [MI]manos levantadas \nhacia el cie[LA]lo\nMe pre[SI]sento ante ti hoy mi [MI]Señor\nPara [LA]recibir de [SI]ti \nla [SOL#m]fuerza y el po[DO#m]der\nPara [LA]vivir [FA#m]junto a [SI]ti",
+      "/Llenas [MI]hoy mi corazón \ncon tu pre[LA]sencia\nLlenas [SI]de alegría y paz \ntodo mi [DO#m]ser\nDe cual[LA]quier necesidad \ntú me res[FA#m]ponderás\nPorque me [LA]amas, me [SI]amas/[LA][MI]"
+    ]
   },
   {
     "titulo": "Consagrarme todo entero",
