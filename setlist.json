@@ -1,30 +1,3 @@
 {
-  "name": "Bautismos",
-  "expira": "2026-12-06",
-  "songs": [
-    "Al que es digno",
-    "Somos un cuerpo en Cristo",
-    "Tu hermano soy",
-    "Bueno es alabar oh Señor",
-    "Que sería de mí",
-    "Con mis manos levantadas hacia el cielo",
-    "La bondad de Dios (Te amo Dios)",
-    "Recíbela"
-  ],
-  "listas": [
-    {
-      "name": "Bautismos",
-      "expira": "2026-12-06",
-      "songs": [
-        "Al que es digno",
-        "Somos un cuerpo en Cristo",
-        "Tu hermano soy",
-        "Bueno es alabar oh Señor",
-        "Que sería de mí",
-        "Con mis manos levantadas hacia el cielo",
-        "La bondad de Dios (Te amo Dios)",
-        "Recíbela"
-      ]
-    }
-  ]
+  "listas": []
 }
