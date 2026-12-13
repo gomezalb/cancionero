@@ -498,7 +498,12 @@
       "<b>/Sumérgeme <br>en el río de tu Espíritu,<br>necesito refrescar este seco corazón, <br>sediento de ti/</b>"
     ],
     "tono": "SOL",
-    "carpeta": "C"
+    "carpeta": "",
+    "acordes": [
+      "[SOL]Cansado del camino, [RE]sediento de ti\nun [MIm]desierto he cruzado,\nsin [DO]fuerzas he quedado, \n[RE]vengo a ti.",
+      "[SOL]Luché como soldado y a [RE]veces sufrí\ny aunque la [MIm]lucha he ganado,\nmi arma[DO]dura he desgastado,\n[RE]vengo a ti.",
+      "/Sumérgeme[SOL] \nen el río de tu [SIm]Espíritu,\nnece[DO]sito refrescar este [LAm]seco corazón, \nse[RE]diento de ti/"
+    ]
   },
   {
     "titulo": "Canta oh buen cristiano",
@@ -1991,7 +1996,7 @@
       "<b>En la cruz diste tu vida,<br>entregaste todo allí,<br>vida eterna regalaste al morir<br>por tu sangre tengo entrada,<br>ante el trono celestial,<br>puedo entrar confiadamente ante ti.<br><br>/Gracias, gracias Señor, <br>gracias mi Señor Jesús/</b>"
     ],
     "tono": "MI",
-    "carpeta": "",
+    "carpeta": "M",
     "acordes": [
       "Me has to[MIm]mado en tus brazos\ny me has [RE]dado salvación,\nde tu [MIm]amor has derramado en mi cora[RE]zón.\nNo [MIm]sabré agradecerte \nlo que has [RE]hecho por mí,\nsolo [LAm]puedo darte ahora mi can[RE]ción.\n\n/[SOL]Gra[RE]cias, [LAm]gracias [MIm]Señor, \n[SOL]gracias mi [RE]Señor [DO]Jesús/",
       "En la [MIm]cruz diste tu vida,\nentre[RE]gaste todo allí,\nvida [MIm]eterna regalaste al [RE]morir\npor tu [MIm]sangre tengo entrada,\nante el [RE]trono celestial,\npuedo [LAm]entrar confiadamente ante [RE]ti.\n\n/[SOL]Gra[RE]cias, [LAm]gracias [MIm]Señor, \n[SOL]gracias mi [RE]Señor [DO]Jesús/"
