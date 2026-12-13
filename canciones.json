@@ -1990,8 +1990,12 @@
       "<b>Me has tomado en tus brazos<br>y me has dado salvación,<br>de tu amor has derramado en mi corazón.<br>No sabré agradecerte <br>lo que has hecho por mí,<br>solo puedo darte ahora mi canción.<br><br>/Gracias, gracias Señor, <br>gracias mi Señor Jesús/</b>",
       "<b>En la cruz diste tu vida,<br>entregaste todo allí,<br>vida eterna regalaste al morir<br>por tu sangre tengo entrada,<br>ante el trono celestial,<br>puedo entrar confiadamente ante ti.<br><br>/Gracias, gracias Señor, <br>gracias mi Señor Jesús/</b>"
     ],
-    "tono": "MIm",
-    "carpeta": "M"
+    "tono": "MI",
+    "carpeta": "",
+    "acordes": [
+      "Me has to[MIm]mado en tus brazos\ny me has [RE]dado salvación,\nde tu [MIm]amor has derramado en mi cora[RE]zón.\nNo [MIm]sabré agradecerte \nlo que has [RE]hecho por mí,\nsolo [LAm]puedo darte ahora mi can[RE]ción.\n\n/[SOL]Gra[RE]cias, [LAm]gracias [MIm]Señor, \n[SOL]gracias mi [RE]Señor [DO]Jesús/",
+      "En la [MIm]cruz diste tu vida,\nentre[RE]gaste todo allí,\nvida [MIm]eterna regalaste al [RE]morir\npor tu [MIm]sangre tengo entrada,\nante el [RE]trono celestial,\npuedo [LAm]entrar confiadamente ante [RE]ti.\n\n/[SOL]Gra[RE]cias, [LAm]gracias [MIm]Señor, \n[SOL]gracias mi [RE]Señor [DO]Jesús/"
+    ]
   },
   {
     "titulo": "Me hirió el pecado",
